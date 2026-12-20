@@ -1,0 +1,578 @@
+<?xml version="1.0"?>
+<rdf:RDF xmlns="http://example.org/tollywood-movie-ontology#"
+     xml:base="http://example.org/tollywood-movie-ontology"
+     xmlns:ns3="http://example.org/tollywood-movie-ontology#"
+     xmlns:owl="http://www.w3.org/2002/07/owl#"
+     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+     xmlns:xml="http://www.w3.org/XML/1998/namespace"
+     xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#">
+    <owl:Ontology rdf:about="http://example.org/tollywood-movie-ontology">
+        <rdfs:comment>A small educational ontology about Telugu-language films, actors, directors, genres and production companies.</rdfs:comment>
+        <rdfs:label>Tollywood Movie Ontology</rdfs:label>
+    </owl:Ontology>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Object Properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://example.org/tollywood-movie-ontology#directedBy -->
+
+    <owl:ObjectProperty rdf:about="http://example.org/tollywood-movie-ontology#directedBy">
+        <rdfs:domain rdf:resource="http://example.org/tollywood-movie-ontology#Movie"/>
+        <rdfs:range rdf:resource="http://example.org/tollywood-movie-ontology#Director"/>
+        <rdfs:comment>Connects a movie to its director.</rdfs:comment>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://example.org/tollywood-movie-ontology#hasActor -->
+
+    <owl:ObjectProperty rdf:about="http://example.org/tollywood-movie-ontology#hasActor">
+        <rdfs:domain rdf:resource="http://example.org/tollywood-movie-ontology#Movie"/>
+        <rdfs:range rdf:resource="http://example.org/tollywood-movie-ontology#Actor"/>
+        <rdfs:comment>Connects a movie to an actor.</rdfs:comment>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://example.org/tollywood-movie-ontology#hasGenre -->
+
+    <owl:ObjectProperty rdf:about="http://example.org/tollywood-movie-ontology#hasGenre">
+        <rdfs:domain rdf:resource="http://example.org/tollywood-movie-ontology#Movie"/>
+        <rdfs:range rdf:resource="http://example.org/tollywood-movie-ontology#Genre"/>
+        <rdfs:comment>Connects a movie to a genre.</rdfs:comment>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://example.org/tollywood-movie-ontology#producedBy -->
+
+    <owl:ObjectProperty rdf:about="http://example.org/tollywood-movie-ontology#producedBy">
+        <rdfs:domain rdf:resource="http://example.org/tollywood-movie-ontology#Movie"/>
+        <rdfs:range rdf:resource="http://example.org/tollywood-movie-ontology#ProductionCompany"/>
+        <rdfs:comment>Connects a movie to its production company.</rdfs:comment>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://example.org/tollywood-movie-ontology#releasing_country -->
+
+    <owl:ObjectProperty rdf:about="http://example.org/tollywood-movie-ontology#releasing_country"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Data properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://example.org/tollywood-movie-ontology#companyName -->
+
+    <owl:DatatypeProperty rdf:about="http://example.org/tollywood-movie-ontology#companyName">
+        <rdfs:domain rdf:resource="http://example.org/tollywood-movie-ontology#ProductionCompany"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://example.org/tollywood-movie-ontology#genreName -->
+
+    <owl:DatatypeProperty rdf:about="http://example.org/tollywood-movie-ontology#genreName">
+        <rdfs:domain rdf:resource="http://example.org/tollywood-movie-ontology#Genre"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://example.org/tollywood-movie-ontology#language -->
+
+    <owl:DatatypeProperty rdf:about="http://example.org/tollywood-movie-ontology#language">
+        <rdfs:domain rdf:resource="http://example.org/tollywood-movie-ontology#Movie"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://example.org/tollywood-movie-ontology#personName -->
+
+    <owl:DatatypeProperty rdf:about="http://example.org/tollywood-movie-ontology#personName">
+        <rdfs:domain rdf:resource="http://example.org/tollywood-movie-ontology#Person"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://example.org/tollywood-movie-ontology#releaseYear -->
+
+    <owl:DatatypeProperty rdf:about="http://example.org/tollywood-movie-ontology#releaseYear">
+        <rdfs:domain rdf:resource="http://example.org/tollywood-movie-ontology#Movie"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://example.org/tollywood-movie-ontology#release_country -->
+
+    <owl:DatatypeProperty rdf:about="http://example.org/tollywood-movie-ontology#release_country"/>
+    
+
+
+    <!-- http://example.org/tollywood-movie-ontology#title -->
+
+    <owl:DatatypeProperty rdf:about="http://example.org/tollywood-movie-ontology#title">
+        <rdfs:domain rdf:resource="http://example.org/tollywood-movie-ontology#Movie"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Classes
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://example.org/tollywood-movie-ontology#Actor -->
+
+    <owl:Class rdf:about="http://example.org/tollywood-movie-ontology#Actor">
+        <rdfs:subClassOf rdf:resource="http://example.org/tollywood-movie-ontology#Person"/>
+        <rdfs:comment>A performer appearing in a movie.</rdfs:comment>
+    </owl:Class>
+    
+
+
+    <!-- http://example.org/tollywood-movie-ontology#Country -->
+
+    <owl:Class rdf:about="http://example.org/tollywood-movie-ontology#Country"/>
+    
+
+
+    <!-- http://example.org/tollywood-movie-ontology#Director -->
+
+    <owl:Class rdf:about="http://example.org/tollywood-movie-ontology#Director">
+        <rdfs:subClassOf rdf:resource="http://example.org/tollywood-movie-ontology#Person"/>
+        <rdfs:comment>A person who directs a movie.</rdfs:comment>
+    </owl:Class>
+    
+
+
+    <!-- http://example.org/tollywood-movie-ontology#Genre -->
+
+    <owl:Class rdf:about="http://example.org/tollywood-movie-ontology#Genre">
+        <rdfs:comment>A movie genre.</rdfs:comment>
+    </owl:Class>
+    
+
+
+    <!-- http://example.org/tollywood-movie-ontology#Movie -->
+
+    <owl:Class rdf:about="http://example.org/tollywood-movie-ontology#Movie">
+        <rdfs:comment>A Telugu-language film.</rdfs:comment>
+    </owl:Class>
+    
+
+
+    <!-- http://example.org/tollywood-movie-ontology#Person -->
+
+    <owl:Class rdf:about="http://example.org/tollywood-movie-ontology#Person">
+        <rdfs:comment>A person involved in Telugu cinema.</rdfs:comment>
+    </owl:Class>
+    
+
+
+    <!-- http://example.org/tollywood-movie-ontology#ProductionCompany -->
+
+    <owl:Class rdf:about="http://example.org/tollywood-movie-ontology#ProductionCompany">
+        <rdfs:comment>A company involved in producing a movie.</rdfs:comment>
+    </owl:Class>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Individuals
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://example.org/tollywood-movie-ontology#Action -->
+
+    <owl:NamedIndividual rdf:about="http://example.org/tollywood-movie-ontology#Action">
+        <rdf:type rdf:resource="http://example.org/tollywood-movie-ontology#Genre"/>
+        <genreName>Action</genreName>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/tollywood-movie-ontology#AjayDevgn -->
+
+    <owl:NamedIndividual rdf:about="http://example.org/tollywood-movie-ontology#AjayDevgn">
+        <rdf:type rdf:resource="http://example.org/tollywood-movie-ontology#Actor"/>
+        <personName>Ajay Devgn</personName>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/tollywood-movie-ontology#AliaBhatt -->
+
+    <owl:NamedIndividual rdf:about="http://example.org/tollywood-movie-ontology#AliaBhatt">
+        <rdf:type rdf:resource="http://example.org/tollywood-movie-ontology#Actor"/>
+        <personName>Alia Bhatt</personName>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/tollywood-movie-ontology#AlluArjun -->
+
+    <owl:NamedIndividual rdf:about="http://example.org/tollywood-movie-ontology#AlluArjun">
+        <rdf:type rdf:resource="http://example.org/tollywood-movie-ontology#Actor"/>
+        <personName>Allu Arjun</personName>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/tollywood-movie-ontology#AnushkaShetty -->
+
+    <owl:NamedIndividual rdf:about="http://example.org/tollywood-movie-ontology#AnushkaShetty">
+        <rdf:type rdf:resource="http://example.org/tollywood-movie-ontology#Actor"/>
+        <personName>Anushka Shetty</personName>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/tollywood-movie-ontology#ArkaMediaWorks -->
+
+    <owl:NamedIndividual rdf:about="http://example.org/tollywood-movie-ontology#ArkaMediaWorks">
+        <rdf:type rdf:resource="http://example.org/tollywood-movie-ontology#ProductionCompany"/>
+        <companyName>Arka Media Works</companyName>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/tollywood-movie-ontology#BaahubaliTheBeginning -->
+
+    <owl:NamedIndividual rdf:about="http://example.org/tollywood-movie-ontology#BaahubaliTheBeginning">
+        <rdf:type rdf:resource="http://example.org/tollywood-movie-ontology#Movie"/>
+        <directedBy rdf:resource="http://example.org/tollywood-movie-ontology#SSRajamouli"/>
+        <hasActor rdf:resource="http://example.org/tollywood-movie-ontology#AnushkaShetty"/>
+        <hasActor rdf:resource="http://example.org/tollywood-movie-ontology#Prabhas"/>
+        <hasActor rdf:resource="http://example.org/tollywood-movie-ontology#RanaDaggubati"/>
+        <hasActor rdf:resource="http://example.org/tollywood-movie-ontology#TamannaahBhatia"/>
+        <hasGenre rdf:resource="http://example.org/tollywood-movie-ontology#Action"/>
+        <hasGenre rdf:resource="http://example.org/tollywood-movie-ontology#Fantasy"/>
+        <producedBy rdf:resource="http://example.org/tollywood-movie-ontology#ArkaMediaWorks"/>
+        <releasing_country rdf:resource="http://example.org/tollywood-movie-ontology#UK"/>
+        <releasing_country rdf:resource="http://example.org/tollywood-movie-ontology#USA"/>
+        <language>Telugu</language>
+        <releaseYear rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2015</releaseYear>
+        <title>Baahubali: The Beginning</title>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/tollywood-movie-ontology#DVVEntertainment -->
+
+    <owl:NamedIndividual rdf:about="http://example.org/tollywood-movie-ontology#DVVEntertainment">
+        <rdf:type rdf:resource="http://example.org/tollywood-movie-ontology#ProductionCompany"/>
+        <companyName>DVV Entertainment</companyName>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/tollywood-movie-ontology#Drama -->
+
+    <owl:NamedIndividual rdf:about="http://example.org/tollywood-movie-ontology#Drama">
+        <rdf:type rdf:resource="http://example.org/tollywood-movie-ontology#Genre"/>
+        <genreName>Drama</genreName>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/tollywood-movie-ontology#Eega -->
+
+    <owl:NamedIndividual rdf:about="http://example.org/tollywood-movie-ontology#Eega">
+        <rdf:type rdf:resource="http://example.org/tollywood-movie-ontology#Movie"/>
+        <directedBy rdf:resource="http://example.org/tollywood-movie-ontology#SSRajamouli"/>
+        <hasActor rdf:resource="http://example.org/tollywood-movie-ontology#Nani"/>
+        <hasActor rdf:resource="http://example.org/tollywood-movie-ontology#SamanthaRuthPrabhu"/>
+        <hasActor rdf:resource="http://example.org/tollywood-movie-ontology#Sudeep"/>
+        <hasGenre rdf:resource="http://example.org/tollywood-movie-ontology#Fantasy"/>
+        <hasGenre rdf:resource="http://example.org/tollywood-movie-ontology#Thriller"/>
+        <producedBy rdf:resource="http://example.org/tollywood-movie-ontology#VaaraahiChalanaChitram"/>
+        <language>Telugu</language>
+        <releaseYear rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2012</releaseYear>
+        <title>Eega</title>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/tollywood-movie-ontology#FahadhFaasil -->
+
+    <owl:NamedIndividual rdf:about="http://example.org/tollywood-movie-ontology#FahadhFaasil">
+        <rdf:type rdf:resource="http://example.org/tollywood-movie-ontology#Actor"/>
+        <personName>Fahadh Faasil</personName>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/tollywood-movie-ontology#Fantasy -->
+
+    <owl:NamedIndividual rdf:about="http://example.org/tollywood-movie-ontology#Fantasy">
+        <rdf:type rdf:resource="http://example.org/tollywood-movie-ontology#Genre"/>
+        <genreName>Fantasy</genreName>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/tollywood-movie-ontology#GeethaArts -->
+
+    <owl:NamedIndividual rdf:about="http://example.org/tollywood-movie-ontology#GeethaArts">
+        <rdf:type rdf:resource="http://example.org/tollywood-movie-ontology#ProductionCompany"/>
+        <companyName>Geetha Arts</companyName>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/tollywood-movie-ontology#KajalAggarwal -->
+
+    <owl:NamedIndividual rdf:about="http://example.org/tollywood-movie-ontology#KajalAggarwal">
+        <rdf:type rdf:resource="http://example.org/tollywood-movie-ontology#Actor"/>
+        <personName>Kajal Aggarwal</personName>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/tollywood-movie-ontology#Magadheera -->
+
+    <owl:NamedIndividual rdf:about="http://example.org/tollywood-movie-ontology#Magadheera">
+        <rdf:type rdf:resource="http://example.org/tollywood-movie-ontology#Movie"/>
+        <directedBy rdf:resource="http://example.org/tollywood-movie-ontology#SSRajamouli"/>
+        <hasActor rdf:resource="http://example.org/tollywood-movie-ontology#KajalAggarwal"/>
+        <hasActor rdf:resource="http://example.org/tollywood-movie-ontology#RamCharan"/>
+        <hasGenre rdf:resource="http://example.org/tollywood-movie-ontology#Action"/>
+        <hasGenre rdf:resource="http://example.org/tollywood-movie-ontology#Fantasy"/>
+        <hasGenre rdf:resource="http://example.org/tollywood-movie-ontology#Romance"/>
+        <producedBy rdf:resource="http://example.org/tollywood-movie-ontology#GeethaArts"/>
+        <language>Telugu</language>
+        <releaseYear rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2009</releaseYear>
+        <title>Magadheera</title>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/tollywood-movie-ontology#MythriMovieMakers -->
+
+    <owl:NamedIndividual rdf:about="http://example.org/tollywood-movie-ontology#MythriMovieMakers">
+        <rdf:type rdf:resource="http://example.org/tollywood-movie-ontology#ProductionCompany"/>
+        <companyName>Mythri Movie Makers</companyName>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/tollywood-movie-ontology#NTRJr -->
+
+    <owl:NamedIndividual rdf:about="http://example.org/tollywood-movie-ontology#NTRJr">
+        <rdf:type rdf:resource="http://example.org/tollywood-movie-ontology#Actor"/>
+        <personName>N. T. Rama Rao Jr.</personName>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/tollywood-movie-ontology#Nani -->
+
+    <owl:NamedIndividual rdf:about="http://example.org/tollywood-movie-ontology#Nani">
+        <rdf:type rdf:resource="http://example.org/tollywood-movie-ontology#Actor"/>
+        <personName>Nani</personName>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/tollywood-movie-ontology#Prabhas -->
+
+    <owl:NamedIndividual rdf:about="http://example.org/tollywood-movie-ontology#Prabhas">
+        <rdf:type rdf:resource="http://example.org/tollywood-movie-ontology#Actor"/>
+        <personName>Prabhas</personName>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/tollywood-movie-ontology#PushpaTheRise -->
+
+    <owl:NamedIndividual rdf:about="http://example.org/tollywood-movie-ontology#PushpaTheRise">
+        <rdf:type rdf:resource="http://example.org/tollywood-movie-ontology#Movie"/>
+        <directedBy rdf:resource="http://example.org/tollywood-movie-ontology#Sukumar"/>
+        <hasActor rdf:resource="http://example.org/tollywood-movie-ontology#AlluArjun"/>
+        <hasActor rdf:resource="http://example.org/tollywood-movie-ontology#FahadhFaasil"/>
+        <hasActor rdf:resource="http://example.org/tollywood-movie-ontology#RashmikaMandanna"/>
+        <hasGenre rdf:resource="http://example.org/tollywood-movie-ontology#Action"/>
+        <hasGenre rdf:resource="http://example.org/tollywood-movie-ontology#Drama"/>
+        <producedBy rdf:resource="http://example.org/tollywood-movie-ontology#MythriMovieMakers"/>
+        <language>Telugu</language>
+        <releaseYear rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2021</releaseYear>
+        <title>Pushpa: The Rise</title>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/tollywood-movie-ontology#RRR -->
+
+    <owl:NamedIndividual rdf:about="http://example.org/tollywood-movie-ontology#RRR">
+        <rdf:type rdf:resource="http://example.org/tollywood-movie-ontology#Movie"/>
+        <directedBy rdf:resource="http://example.org/tollywood-movie-ontology#SSRajamouli"/>
+        <hasActor rdf:resource="http://example.org/tollywood-movie-ontology#AjayDevgn"/>
+        <hasActor rdf:resource="http://example.org/tollywood-movie-ontology#AliaBhatt"/>
+        <hasActor rdf:resource="http://example.org/tollywood-movie-ontology#NTRJr"/>
+        <hasActor rdf:resource="http://example.org/tollywood-movie-ontology#RamCharan"/>
+        <hasGenre rdf:resource="http://example.org/tollywood-movie-ontology#Action"/>
+        <hasGenre rdf:resource="http://example.org/tollywood-movie-ontology#Drama"/>
+        <producedBy rdf:resource="http://example.org/tollywood-movie-ontology#DVVEntertainment"/>
+        <language>Telugu</language>
+        <releaseYear rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2022</releaseYear>
+        <title>RRR</title>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/tollywood-movie-ontology#RamCharan -->
+
+    <owl:NamedIndividual rdf:about="http://example.org/tollywood-movie-ontology#RamCharan">
+        <rdf:type rdf:resource="http://example.org/tollywood-movie-ontology#Actor"/>
+        <personName>Ram Charan</personName>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/tollywood-movie-ontology#RanaDaggubati -->
+
+    <owl:NamedIndividual rdf:about="http://example.org/tollywood-movie-ontology#RanaDaggubati">
+        <rdf:type rdf:resource="http://example.org/tollywood-movie-ontology#Actor"/>
+        <personName>Rana Daggubati</personName>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/tollywood-movie-ontology#RashmikaMandanna -->
+
+    <owl:NamedIndividual rdf:about="http://example.org/tollywood-movie-ontology#RashmikaMandanna">
+        <rdf:type rdf:resource="http://example.org/tollywood-movie-ontology#Actor"/>
+        <personName>Rashmika Mandanna</personName>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/tollywood-movie-ontology#Romance -->
+
+    <owl:NamedIndividual rdf:about="http://example.org/tollywood-movie-ontology#Romance">
+        <rdf:type rdf:resource="http://example.org/tollywood-movie-ontology#Genre"/>
+        <genreName>Romance</genreName>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/tollywood-movie-ontology#SSRajamouli -->
+
+    <owl:NamedIndividual rdf:about="http://example.org/tollywood-movie-ontology#SSRajamouli">
+        <rdf:type rdf:resource="http://example.org/tollywood-movie-ontology#Director"/>
+        <personName>S. S. Rajamouli</personName>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/tollywood-movie-ontology#SamanthaRuthPrabhu -->
+
+    <owl:NamedIndividual rdf:about="http://example.org/tollywood-movie-ontology#SamanthaRuthPrabhu">
+        <rdf:type rdf:resource="http://example.org/tollywood-movie-ontology#Actor"/>
+        <personName>Samantha Ruth Prabhu</personName>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/tollywood-movie-ontology#Sudeep -->
+
+    <owl:NamedIndividual rdf:about="http://example.org/tollywood-movie-ontology#Sudeep">
+        <rdf:type rdf:resource="http://example.org/tollywood-movie-ontology#Actor"/>
+        <personName>Sudeep</personName>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/tollywood-movie-ontology#Sukumar -->
+
+    <owl:NamedIndividual rdf:about="http://example.org/tollywood-movie-ontology#Sukumar">
+        <rdf:type rdf:resource="http://example.org/tollywood-movie-ontology#Director"/>
+        <personName>Sukumar</personName>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/tollywood-movie-ontology#TamannaahBhatia -->
+
+    <owl:NamedIndividual rdf:about="http://example.org/tollywood-movie-ontology#TamannaahBhatia">
+        <rdf:type rdf:resource="http://example.org/tollywood-movie-ontology#Actor"/>
+        <personName>Tamannaah Bhatia</personName>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/tollywood-movie-ontology#Thriller -->
+
+    <owl:NamedIndividual rdf:about="http://example.org/tollywood-movie-ontology#Thriller">
+        <rdf:type rdf:resource="http://example.org/tollywood-movie-ontology#Genre"/>
+        <genreName>Thriller</genreName>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/tollywood-movie-ontology#UK -->
+
+    <owl:NamedIndividual rdf:about="http://example.org/tollywood-movie-ontology#UK">
+        <rdf:type rdf:resource="http://example.org/tollywood-movie-ontology#Country"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/tollywood-movie-ontology#USA -->
+
+    <owl:NamedIndividual rdf:about="http://example.org/tollywood-movie-ontology#USA">
+        <rdf:type rdf:resource="http://example.org/tollywood-movie-ontology#Country"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/tollywood-movie-ontology#VaaraahiChalanaChitram -->
+
+    <owl:NamedIndividual rdf:about="http://example.org/tollywood-movie-ontology#VaaraahiChalanaChitram">
+        <rdf:type rdf:resource="http://example.org/tollywood-movie-ontology#ProductionCompany"/>
+        <companyName>Vaaraahi Chalana Chitram</companyName>
+    </owl:NamedIndividual>
+</rdf:RDF>
+
+
+
+<!-- Generated by the OWL API (version 4.5.29.2024-05-13T12:11:03Z) https://github.com/owlcs/owlapi -->
+
